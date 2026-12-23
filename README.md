@@ -33,7 +33,7 @@ Stdlib-only Python AST transpiler converting React/JSX UI into Vue, Svelte, Soli
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/polyglot-framework-exporter.git
+git clone https://github.com/NullAITech/polyglot-framework-exporter.git
 cd polyglot-framework-exporter
 
 # Start the local Python HTTP workstation on http://127.0.0.1:8126
@@ -53,7 +53,7 @@ npm test
 ## Live URL
 
 - **Web Workbench**: [https://polyglot-framework-exporter.netlify.app](https://polyglot-framework-exporter.netlify.app)
-- **Zoth Studio v2 Dossier**: [https://zoth.nullai.tech/tools/polyglot-framework-exporter](https://zoth.nullai.tech/tools/polyglot-framework-exporter)
+- **Zoth Studio v2 Dossier**: [https://zoth.tech/tools/polyglot-framework-exporter](https://zoth.tech/tools/polyglot-framework-exporter)
 
 ---
 
